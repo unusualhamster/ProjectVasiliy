@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aba360eb-108c-41ca-bbea-df283e16de75">
+  <producedTypes>
+    <refType typeId="30ce3e3f-6797-4c72-b3d9-f20d4cb74359" valueTypeId="3afc33de-84d1-4473-8295-60b9da8211f9"/>
+    <listType typeId="2b2b38dd-7092-479a-974b-6313730e0c08" valueTypeId="75a53ded-dac8-4820-9f43-5d817515b1cf"/>
+    <managerType typeId="cb919dce-0bf1-4610-8bf0-bc5238334b06" valueTypeId="b436e07a-247d-4dee-b7aa-eaf0b868329a"/>
+  </producedTypes>
+  <name>Перечисление</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перечисление</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Enum>
